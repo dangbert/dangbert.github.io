@@ -26,6 +26,9 @@ Additionally, code is available [here](https://github.com/dangbert/college) for 
 ## Science
 * [PHYS 122 - Electricity and Magnetism](https://drive.google.com/drive/u/1/folders/1fRmRb7B-qmtQeaYT3hgD7l81eJY9g7OE)
 
+## Spanish
+* [Spanish Cheatsheet](https://drive.google.com/file/d/1-NWtFo6Yn3_dAkeii6wkiqcq97p_V9Pa/view?usp=drive_link)
+
 
 ## Video / Editing
 * [ffmpeg Documentation](https://ffmpeg.org/ffmpeg.html) (brief)
