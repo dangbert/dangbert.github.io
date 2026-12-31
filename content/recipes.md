@@ -196,7 +196,7 @@ title: Recipes | engbert.me
 
 #### [Apple Pie](https://www.allrecipes.com/recipe/12682/apple-pie-by-grandma-ople/)
 * I followed the recipe above (doubled for two pies) but baked it according to [this recipe](https://www.tasteofhome.com/recipes/apple-pie/) and added the spices (ginger, cinnamon, nutmeg) from that recipe as well.
-  * BUT the first pie I baked was very soupy after cutting, so the second one I left in the over for like an additional 40 minutes and then there were no issues.  (But also I may have not added enough flour when following the recipe).
+  * BUT the first pie I baked was very soupy after cutting, so the second one I left in the oven for like an additional 40 minutes and then there were no issues.  (But also I may have not added enough flour when following the recipe).
   * I used 6.5 pounds of apples between the two pies and still had almost 2 pounds of apples left.
   * Also I should have chopped the apples much finer (the smaller the better), mine were not soft enough after baking.
 
